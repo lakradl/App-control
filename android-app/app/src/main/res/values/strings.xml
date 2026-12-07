@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">App Control</string>
+    <string name="accessibility_service_label">App Control Protection</string>
+    <string name="accessibility_service_description">Detects when a blocked or protected app is opened so App Control can display the lock screen and restrict background activity.</string>
+</resources>

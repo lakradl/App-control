@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_canvas">#0E1117</color>
+    <color name="bg_surface">#171B26</color>
+    <color name="bg_surface_alt">#1E2433</color>
+    <color name="accent">#7C83FF</color>
+    <color name="text_primary">#F1F4FA</color>
+    <color name="text_secondary">#9BA3B8</color>
+    <color name="status_allowed">#34D399</color>
+    <color name="status_blocked">#F87171</color>
+    <color name="status_ask">#FBBF24</color>
+    <color name="banner_danger_bg">#2A141A</color>
+</resources>
