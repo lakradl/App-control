@@ -1,0 +1,6 @@
+{
+  "name": "App Control",
+  "description": "Mobile-first Android app locker and permission manager prototype with PIN security, app access rules, lock screen simulation, and activity logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
